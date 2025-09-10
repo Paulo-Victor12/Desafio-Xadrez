@@ -1,0 +1,60 @@
+#include <stdio.h>
+
+int main() {
+    // -------------------------------
+    // Movimento da TORRE - FOR
+    // -------------------------------
+    int casasTorre = 5;
+    printf("Movimento da TORRE (5 casas para a direita):\n");
+    for (int i = 1; i <= casasTorre; i++) {
+        printf("Passo %d: Direita\n", i);
+    }
+
+    // -------------------------------
+    // Movimento do BISPO - WHILE
+    // -------------------------------
+    int casasBispo = 5;
+    int contadorBispo = 1;
+    printf("\nMovimento do BISPO (5 casas na diagonal para cima e à direita):\n");
+    while (contadorBispo <= casasBispo) {
+        printf("Passo %d: Cima Direita\n", contadorBispo);
+        contadorBispo++;
+    }
+
+    // -------------------------------
+    // Movimento da RAINHA - DO-WHILE
+    // -------------------------------
+    int casasRainha = 8;
+    int contadorRainha = 1;
+    printf("\nMovimento da RAINHA (8 casas para a esquerda):\n");
+    do {
+        printf("Passo %d: Esquerda\n", contadorRainha);
+        contadorRainha++;
+    } while (contadorRainha <= casasRainha);
+
+    // -------------------------------
+    // Movimento do CAVALO - FOR + WHILE
+    // -------------------------------
+    // O cavalo se move em "L": duas casas para baixo e uma para a esquerda.
+    // Vamos repetir esse movimento 3 vezes como exemplo.
+
+    int movimentosCavalo = 3;  // número de movimentos em "L" que o cavalo fará
+    int passos;
+
+    printf("\nMovimento do CAVALO (3 movimentos em 'L': Baixo, Baixo, Esquerda):\n");
+
+    for (int i = 1; i <= movimentosCavalo; i++) {
+        passos = 1;
+
+        // Primeiro, o cavalo move duas casas para baixo (usando while)
+        while (passos <= 2) {
+            printf("Movimento %d - Passo %d: Baixo\n", i, passos);
+            passos++;
+        }
+
+        // Em seguida, uma casa para a esquerda
+        printf("Movimento %d - Passo 3: Esquerda\n", i);
+    }
+
+    return 0;
+}
